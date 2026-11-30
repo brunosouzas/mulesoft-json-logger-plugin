@@ -10,6 +10,7 @@ Article: none
 
 ## Source of truth
 
+- Architecture, source paths and schema generation: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 - Delivery: the vault note `10-personal/processos/entrega-mulesoft-proposta-2026-11-21.md` (section "Bibliotecas") and `templates/stages/mulesoft-library.yml` of `azure-devops-mulesoft-reusable-templates`, at the ref `azure-pipelines.yml` pins.
 
 ## Changes

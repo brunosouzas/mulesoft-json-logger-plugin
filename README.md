@@ -39,6 +39,10 @@ Improvements:
 * Minimized dependency footprint (down from ~23MB to ~13MB)
 * Optimized parsing of TypedValue content fields
 
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md): context, main flow, source paths and schema generation.
+
 ## Releasing
 A merge into `main` releases the version of the POM: the pipeline makes the tag `vX.Y.Z`, publishes `X.Y.Z` to the org's Exchange and moves `main` to the next SNAPSHOT. For a minor or a major, change the version in the pull request (for example, to `1.2.0-SNAPSHOT`).
 
